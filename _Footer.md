@@ -1,1 +1,2 @@
-Testing a custom footer
+- Testing a custom footer
+- second bullet
